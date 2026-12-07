@@ -1,0 +1,64 @@
+{
+  "skill_name": "minecraft-blockbench-modeler",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "texture-dragon",
+      "prompt": "Create a Minecraft dragon with a deliberate 128x128 pixel-art texture, documented palette, UV layout, and editable Blockbench source.",
+      "checks": [
+        "texture dimensions documented",
+        "UVs visually inspected or marked NOT TESTED",
+        "source file delivered",
+        "no unsupported runtime claims"
+      ]
+    },
+    {
+      "id": "quadruped-rig",
+      "prompt": "Create a wolf rig with idle, walk, run, and attack animations. Explain pivot placement and quadruped gait.",
+      "checks": [
+        "anatomy-aware hierarchy",
+        "pivots checked",
+        "animation states documented",
+        "loop boundaries reviewed"
+      ]
+    },
+    {
+      "id": "flight-animation",
+      "prompt": "Create a flying creature with flap, glide, hover, takeoff, and landing animations.",
+      "checks": [
+        "wing cycle coherent",
+        "tail/body secondary motion",
+        "target interpolation verified",
+        "runtime test status reported"
+      ]
+    },
+    {
+      "id": "uv-repair",
+      "prompt": "Inspect a supplied model with stretched and mirrored UV islands and propose or perform a repair.",
+      "checks": [
+        "source inspected first",
+        "affected faces identified",
+        "UV changes verified in preview when possible"
+      ]
+    },
+    {
+      "id": "plugin-target",
+      "prompt": "Prepare an asset for a specified ModelEngine version without assuming another version's conventions.",
+      "checks": [
+        "exact version requested or stated unknown",
+        "official docs consulted",
+        "source and export separated",
+        "unverified details disclosed"
+      ]
+    },
+    {
+      "id": "static-validation",
+      "prompt": "Run the repository validators on a supplied BBModel and PNG texture.",
+      "checks": [
+        "scripts actually executed",
+        "errors distinguished from warnings",
+        "static validation not described as runtime testing"
+      ]
+    }
+  ]
+}
